@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" fill="none">
+  <defs>
+    <radialGradient id="crestGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A66BFF" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#8D4DE8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090711" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D5B5FF" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#A66BFF" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#8D4DE8" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="210" cy="210" r="196" fill="url(#crestGlow)"/>
+  <circle cx="210" cy="210" r="175" stroke="url(#ringStroke)" stroke-width="1" stroke-dasharray="2 6"/>
+  <circle cx="210" cy="210" r="138" stroke="#A66BFF" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="210" cy="210" r="96" stroke="#D5B5FF" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="10 6"/>
+  <circle cx="210" cy="210" r="46" stroke="#F5F0FF" stroke-opacity="0.55" stroke-width="1.2"/>
+
+  <!-- Crosshair axes -->
+  <line x1="210" y1="20" x2="210" y2="400" stroke="#A66BFF" stroke-opacity="0.18" stroke-width="1"/>
+  <line x1="20" y1="210" x2="400" y2="210" stroke="#A66BFF" stroke-opacity="0.18" stroke-width="1"/>
+  <line x1="76" y1="76" x2="344" y2="344" stroke="#8D4DE8" stroke-opacity="0.14" stroke-width="1"/>
+  <line x1="344" y1="76" x2="76" y2="344" stroke="#8D4DE8" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Constellation polygon -->
+  <polygon points="210,72 330,141 330,279 210,348 90,279 90,141" stroke="#D5B5FF" stroke-opacity="0.24" stroke-width="1"/>
+  <polygon points="210,114 294,210 210,306 126,210" stroke="#A66BFF" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- Orbital nodes -->
+  <circle cx="210" cy="72" r="4" fill="#F5F0FF"/>
+  <circle cx="330" cy="141" r="3" fill="#D5B5FF"/>
+  <circle cx="330" cy="279" r="3.5" fill="#A66BFF"/>
+  <circle cx="210" cy="348" r="4" fill="#D5B5FF"/>
+  <circle cx="90" cy="279" r="3" fill="#A66BFF"/>
+  <circle cx="90" cy="141" r="3.5" fill="#F5F0FF"/>
+  <circle cx="210" cy="210" r="9" fill="#A66BFF" fill-opacity="0.85"/>
+  <circle cx="210" cy="210" r="3.5" fill="#F5F0FF"/>
+</svg>
